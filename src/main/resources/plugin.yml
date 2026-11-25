@@ -1,0 +1,6 @@
+name: NMLCommands
+version: '${version}'
+
+main: io.github.NoOne.nMLCommands.NMLCommands
+api-version: '26.3'
+load: POSTWORLD
